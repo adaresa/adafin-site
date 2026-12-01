@@ -1,6 +1,6 @@
 # adafin.app
 
-The website for [AdaFin](https://github.com/adaresa/adafin-app), an iPhone app for your own Jellyfin server.
+The website for [Adafin](https://github.com/adaresa/adafin-app), an iPhone app for your own Jellyfin server.
 Plain HTML and CSS, no build step, no framework, and nothing loaded from other hosts (no fonts, scripts,
 analytics or cookies), so the privacy policy holds for the site as well as the app.
 
