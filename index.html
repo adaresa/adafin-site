@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AdaFin · for your own Jellyfin server</title>
+  <meta name="description" content="Movies, shows, music and manhwa from your own Jellyfin server. One sign-in, and offline when you need it.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0a0d" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="AdaFin">
+  <meta property="og:description" content="Movies, shows, music and manhwa from your own Jellyfin server.">
+  <meta property="og:url" content="https://adafin.app/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://adafin.app/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-current="page"><img src="/assets/mark.svg" alt="" width="28" height="28"><span>AdaFin</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="https://github.com/adaresa/adafin-app">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="eyebrow reveal" style="--i:0">In development</p>
+          <h1 id="hero-title" class="reveal" style="--i:1">AdaFin</h1>
+          <p class="lede reveal" style="--i:2">
+            An iPhone app for your Jellyfin server. Movies, shows and manhwa in one place, and
+            offline when you need it.
+          </p>
+
+          <div class="availability reveal" style="--i:3">
+            <!--
+              APP STORE BADGE GOES HERE.
+              When AdaFin has a listing, replace the <p class="status"> below with Apple's official
+              "Download on the App Store" badge, linked to the listing URL:
+                <a class="badge" href="https://apps.apple.com/app/..."><img src="/assets/app-store-badge.svg"
+                   alt="Download on the App Store" width="120" height="40"></a>
+              Download the badge from Apple's marketing resources and keep it in /assets, so the
+              page still loads nothing from other hosts. Don't recolour or alter it.
+            -->
+            <p class="status">iPhone · not on the App Store yet</p>
+            <a class="button" href="https://github.com/adaresa/adafin-app">Source code <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <svg class="hero-art" viewBox="0 0 400 340" fill="none" aria-hidden="true" focusable="false">
+          <defs>
+            <clipPath id="strip-window">
+              <rect x="277" y="9" width="114" height="322" rx="9"/>
+            </clipPath>
+          </defs>
+
+          <!-- a screen -->
+          <g class="art-part" style="--i:0">
+            <rect class="soft" x="8" y="56" width="232" height="130" rx="10" stroke="currentColor" stroke-width="1.5"/>
+            <path class="faint" d="M113 106v30l25-15z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <line class="faint" x1="28" y1="166" x2="220" y2="166" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line class="accent progress" x1="28" y1="166" x2="146" y2="166" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          </g>
+
+          <!-- a long strip, scrolling slowly under a fixed reading frame -->
+          <g class="art-part" style="--i:1">
+            <rect class="soft" x="276" y="8" width="116" height="324" rx="10" stroke="currentColor" stroke-width="1.5"/>
+            <g clip-path="url(#strip-window)">
+              <g class="strip-scroll faint" stroke="currentColor" stroke-width="1.5">
+                <rect x="287" y="19" width="94" height="66" rx="4"/>
+                <rect x="287" y="94" width="94" height="44" rx="4"/>
+                <rect x="287" y="147" width="94" height="86" rx="4"/>
+                <rect x="287" y="242" width="94" height="40" rx="4"/>
+                <rect x="287" y="291" width="94" height="52" rx="4"/>
+                <rect x="287" y="352" width="94" height="66" rx="4"/>
+                <rect x="287" y="427" width="94" height="44" rx="4"/>
+                <rect x="287" y="480" width="94" height="86" rx="4"/>
+                <rect x="287" y="575" width="94" height="40" rx="4"/>
+                <rect x="287" y="624" width="94" height="52" rx="4"/>
+              </g>
+            </g>
+            <rect class="accent" x="282" y="141" width="104" height="98" rx="7" stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity="0.1"/>
+          </g>
+
+          <!-- your server -->
+          <g class="art-part" style="--i:2">
+            <rect class="soft" x="58" y="250" width="132" height="32" rx="6" stroke="currentColor" stroke-width="1.5"/>
+            <rect class="soft" x="58" y="290" width="132" height="32" rx="6" stroke="currentColor" stroke-width="1.5"/>
+            <circle class="accent" cx="76" cy="266" r="4" fill="currentColor"/>
+            <circle class="faint" cx="76" cy="306" r="4" fill="currentColor"/>
+            <line class="faint" x1="96" y1="266" x2="170" y2="266" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <line class="faint" x1="96" y1="306" x2="150" y2="306" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path class="faint" d="M124 250v-58" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 5"/>
+            <path class="faint" d="M190 266h80" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 5"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="https://github.com/adaresa/adafin-app">Source code</a></li>
+        </ul>
+      </nav>
+      <p>© 2026 Kasper Vaus. Not affiliated with the Jellyfin project or Streamyfin.</p>
+    </div>
+  </footer>
+</body>
+</html>

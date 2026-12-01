@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · AdaFin</title>
+  <meta name="description" content="What AdaFin does with your data: no account with us, no analytics, no advertising, no tracking.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0a0d" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://adafin.app/privacy/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="28" height="28"><span>AdaFin</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/privacy/" aria-current="page">Privacy</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="https://github.com/adaresa/adafin-app">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc">
+    <div class="wrap">
+      <article>
+        <header class="doc-head">
+          <h1>Privacy policy</h1>
+          <p class="meta">Last updated <time datetime="2026-12-01">1 December 2026</time></p>
+          <p class="intro">
+            AdaFin is an app for the media on <strong>your own Jellyfin server</strong>, made by Kasper Vaus,
+            an individual developer. This policy covers what the app and this website do with your data.
+          </p>
+        </header>
+
+        <section class="summary" aria-labelledby="in-short">
+          <h2 id="in-short">In short</h2>
+          <ul>
+            <li>No account with us, no analytics, no advertising, no tracking and no crash reporting.</li>
+            <li>The developer never receives, stores or sees your data.</li>
+            <li>The app talks to your server, and to the services below only when you use a feature that needs them.</li>
+          </ul>
+        </section>
+
+        <h2 id="your-server">Your Jellyfin server</h2>
+        <p>
+          When you sign in, AdaFin sends your user name and password (or a Quick Connect code) to the
+          server address you enter, and keeps the sign-in token it returns on your device. After that it
+          exchanges what a media app needs:
+        </p>
+        <ul>
+          <li>libraries, items, artwork and subtitles;</li>
+          <li>playback and reading progress;</li>
+          <li>favourites, played and watched marks, and requests you make;</li>
+          <li>device name and app version, shown in Jellyfin’s list of devices and sessions.</li>
+        </ul>
+        <p>
+          The server is run by you or by whoever gave you an account. That person, not the developer of
+          AdaFin, decides how the server keeps this data, under their own privacy terms.
+        </p>
+
+        <h2 id="services-you-set-up">Services you or your server set up</h2>
+        <p>Contacted only when set up on your server or in the app’s settings, and sent only what the feature needs.</p>
+        <dl class="terms">
+          <dt>Seerr</dt>
+          <dd>Browse and request movies and shows. Requests and the account you use there go to that Seerr server.</dd>
+          <dt>Jellyfin plugins</dt>
+          <dd>Streamystats, Marlin search and other plugins your server offers.</dd>
+          <dt>OpenSubtitles</dt>
+          <dd>Only if you enter your own API key, to search for subtitles of what you’re watching.</dd>
+          <dt>Custom menu links</dt>
+          <dd>Links your server lists, opened in an in-app browser.</dd>
+        </dl>
+
+        <h2 id="other-services">Other services</h2>
+        <dl class="terms">
+          <dt>Google Cast</dt>
+          <dd>When you cast, Google’s Cast SDK finds Cast devices on your local network. The chosen device gets the address of the stream on your server.</dd>
+          <dt>TMDB images <code>image.tmdb.org</code></dt>
+          <dd>Posters and backdrops in Seerr requests. TMDB sees your IP address and the images requested.</dd>
+          <dt>Wikidata <code>wikidata.org</code></dt>
+          <dd>Award lookups on an item’s page, by the title’s IMDb identifier. Wikidata sees your IP address and that identifier. Turn it off in Settings&nbsp;→&nbsp;Plugins.</dd>
+        </dl>
+
+        <h2 id="notifications">Notifications</h2>
+        <ul>
+          <li>Notices about the app itself, such as a finished download, are created on your device and go nowhere.</li>
+          <li>If you allow notifications, the app gets a push token from Apple, and Expo’s push service (<code>expo.dev</code>) issues a push token for AdaFin from it.</li>
+          <li>If your server runs the companion plugin that sends notifications, the app gives your server that token, a device ID, your user ID on that server, the app’s language and the server’s address. Your server then sends its notifications through Expo’s push service and Apple.</li>
+          <li>The developer of AdaFin never receives the token and runs no server that sends notifications.</li>
+          <li>Signing out removes the registration from your server.</li>
+        </ul>
+        <p>Google Cast, TMDB, Wikidata, Expo and Apple’s push service never receive your Jellyfin credentials.</p>
+
+        <h2 id="permissions">Permissions</h2>
+        <dl class="terms">
+          <dt>Local network</dt>
+          <dd>To find and reach your Jellyfin server and Cast devices at home.</dd>
+          <dt>Notifications</dt>
+          <dd>For download notices and your server’s notifications.</dd>
+        </dl>
+        <p>AdaFin does not use your location, camera or microphone.</p>
+
+        <h2 id="on-your-device">On your device</h2>
+        <ul>
+          <li>your sign-in token and settings;</li>
+          <li>a cache of artwork and library data;</li>
+          <li>an app log, which leaves the device only if you share it from Settings&nbsp;→&nbsp;Logs;</li>
+          <li>the videos, music and comic chapters you download, excluded from iCloud and device backups.</li>
+        </ul>
+        <p>Signing out removes the sign-in token. Deleting the app deletes all of it.</p>
+
+        <h2 id="apple">Apple</h2>
+        <p>
+          If you agreed in your device settings to share analytics with app developers, Apple may give the
+          developer anonymous, aggregated install and crash statistics. That data comes from Apple, not
+          from AdaFin.
+        </p>
+
+        <h2 id="children">Children</h2>
+        <p>
+          AdaFin is not directed at children and has no features for them in particular. What a child can
+          see depends on the account they use on your server.
+        </p>
+
+        <h2 id="this-website">This website</h2>
+        <p>
+          adafin.app sets no cookies, runs no analytics and loads nothing from other sites. It is hosted on
+          GitHub Pages: like any web host, GitHub receives your IP address and the pages you request, under
+          the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.
+          The developer does not get these records.
+        </p>
+
+        <h2 id="changes">Changes</h2>
+        <p>A changed policy will be published at this address with a new date.</p>
+
+        <h2 id="contact">Contact</h2>
+        <p>Kasper Vaus, <a href="mailto:kasper@adafin.app">kasper@adafin.app</a></p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="https://github.com/adaresa/adafin-app">Source code</a></li>
+        </ul>
+      </nav>
+      <p>© 2026 Kasper Vaus. Not affiliated with the Jellyfin project or Streamyfin.</p>
+    </div>
+  </footer>
+</body>
+</html>

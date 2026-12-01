@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · AdaFin</title>
+  <meta name="description" content="Help with AdaFin: contact, getting started and common questions.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0a0d" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://adafin.app/support/">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="28" height="28"><span>AdaFin</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/support/" aria-current="page">Support</a></li>
+          <li><a href="https://github.com/adaresa/adafin-app">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc">
+    <div class="wrap">
+      <article>
+        <header class="doc-head">
+          <h1>Support</h1>
+          <p class="intro">
+            AdaFin works with your own Jellyfin server. It provides no media: everything comes from the
+            server you sign in to.
+          </p>
+        </header>
+
+        <h2 id="contact">Contact</h2>
+        <div class="contact-card">
+          <a class="email" href="mailto:kasper@adafin.app">kasper@adafin.app</a>
+          <p>
+            Include your iPhone model, iOS version, AdaFin version (Settings&nbsp;→&nbsp;About) and, if you
+            can, the app log (Settings&nbsp;→&nbsp;Logs&nbsp;→&nbsp;Share). Replies within a few days.
+          </p>
+        </div>
+
+        <h2 id="getting-started">Getting started</h2>
+        <ol class="steps">
+          <li>Run <a href="https://jellyfin.org">Jellyfin</a>, or get an account on someone’s server.</li>
+          <li>Enter the server address, such as <code>https://jellyfin.example.com</code> or <code>http://192.168.1.20:8096</code>.</li>
+          <li>Sign in with your user name and password, or Quick Connect.</li>
+        </ol>
+        <p class="note">
+          Tabs follow what your server offers. Manhwa appears when the server has a comic library set up
+          for AdaFin.
+        </p>
+
+        <h2 id="questions">Questions</h2>
+
+        <h3 id="cant-reach-server">The app can’t reach my server</h3>
+        <p>
+          Open the address in Safari on the same iPhone. At home, allow Local Network access
+          (Settings&nbsp;→&nbsp;Privacy &amp; Security&nbsp;→&nbsp;Local Network). Away from home, the
+          server needs an address reachable from the internet.
+        </p>
+
+        <h3 id="downloads">Where are my downloads?</h3>
+        <p>
+          Inside the app, for offline use. They’re excluded from iCloud backups and deleted with the app.
+        </p>
+
+        <h3 id="data">Does AdaFin collect my data?</h3>
+        <p>No. See the <a href="/privacy/">privacy policy</a>.</p>
+
+        <h3 id="open-source">Is AdaFin open source?</h3>
+        <p>
+          Yes: MPL-2.0, based on Streamyfin, at
+          <a href="https://github.com/adaresa/adafin-app">github.com/adaresa/adafin-app</a>.
+          Licences are in Settings&nbsp;→&nbsp;About.
+        </p>
+
+        <p class="note">
+          AdaFin isn’t affiliated with Streamyfin or the Jellyfin project, so send AdaFin questions here.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="https://github.com/adaresa/adafin-app">Source code</a></li>
+        </ul>
+      </nav>
+      <p>© 2026 Kasper Vaus. Not affiliated with the Jellyfin project or Streamyfin.</p>
+    </div>
+  </footer>
+</body>
+</html>
